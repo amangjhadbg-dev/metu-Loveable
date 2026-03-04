@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn Marathi - METU | Master Every Tongue Universally</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: #1a1a1a;
+            overflow-x: hidden;
+        }
+
+        /* Header */
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1.2rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: 2px;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2.5rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: #1a1a1a;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .back-home {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white !important;
+            padding: 10px 25px;
+            border-radius: 50px;
+            font-weight: 700;
+        }
+
+        /* Hero Section */
+        .course-hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            padding: 150px 2rem 80px;
+            text-align: center;
+            color: white;
+        }
+
+        .hero-flag {
+            font-size: 6rem;
+            margin-bottom: 1rem;
+            display: block;
+            animation: bounce 2s ease infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .excellent-choice {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            opacity: 0.95;
+        }
+
+        .course-hero h1 {
+            font-size: 4.5rem;
+            margin-bottom: 1.5rem;
+            font-weight: 800;
+        }
+
+        .course-subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        /* Language Facts */
+        .language-facts {
+            background: white;
+            padding: 80px 2rem;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .facts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+
+        .fact-card {
+            background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+            padding: 2.5rem;
+            border-radius: 20px;
+            text-align: center;
+            border-left: 5px solid #667eea;
+            transition: transform 0.3s;
+        }
+
+        .fact-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .fact-icon {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .fact-card h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            color: #764ba2;
+            font-weight: 700;
+        }
+
+        .fact-card p {
+            font-size: 1.1rem;
+            color: #666;
+            line-height: 1.8;
+        }
+
+        .countries-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+            justify-content: center;
+            margin-top: 1rem;
+        }
+
+        .country-tag {
+            background: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: #764ba2;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        /* Course Overview Poster */
+        .course-poster {
+            padding: 80px 2rem;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+
+        .poster-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 30px;
+            padding: 4rem;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+        }
+
+        .section-title {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-align: center;
+            font-weight: 800;
+            color: #1a1a1a;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 3rem;
+        }
+
+        .poster-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .poster-item {
+            text-align: center;
+            padding: 2rem;
+            background: linear-gradient(135deg, #667eea10 0%, #f093fb10 100%);
+            border-radius: 15px;
+        }
+
+        .poster-item h3 {
+            font-size: 1.5rem;
+            color: #764ba2;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+
+        .poster-item p {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #1a1a1a;
+        }
+
+        /* Course Levels */
+        .course-levels {
+            padding: 80px 2rem;
+            background: white;
+        }
+
+        .levels-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+
+        .level-card {
+            background: white;
+            border-radius: 25px;
+            padding: 3rem;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            border-top: 5px solid #667eea;
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .level-card:nth-child(2) { border-top-color: #764ba2; }
+        .level-card:nth-child(3) { border-top-color: #f093fb; }
+        .level-card:nth-child(4) { border-top-color: #FFD700; }
+
+        .level-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(102, 126, 234, 0.3);
+        }
+
+        .level-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .level-card h3 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: #1a1a1a;
+            font-weight: 800;
+        }
+
+        .duration {
+            font-size: 1.2rem;
+            color: #764ba2;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+        }
+
+        .level-description {
+            color: #666;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+        }
+
+        .level-features {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+
+        .level-features li {
+            padding: 0.8rem 0;
+            border-bottom: 1px solid #f0f0f0;
+            color: #555;
+            font-size: 1rem;
+        }
+
+        .level-features li:before {
+            content: "✓ ";
+            color: #667eea;
+            font-weight: bold;
+            margin-right: 0.5rem;
+        }
+
+        .level-price {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #764ba2;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Batch Schedule */
+        .batch-schedule {
+            padding: 80px 2rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            color: white;
+            text-align: center;
+        }
+
+        .batch-info {
+            max-width: 800px;
+            margin: 3rem auto;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            padding: 3rem;
+            border-radius: 25px;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .batch-date {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+        }
+
+        .batch-text {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+        }
+
+        .spots-left {
+            background: rgba(255, 215, 0, 0.3);
+            padding: 15px 30px;
+            border-radius: 50px;
+            display: inline-block;
+            font-weight: 700;
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+        }
+
+        /* Registration Form */
+        .registration {
+            padding: 80px 2rem;
+            background: white;
+        }
+
+        .registration-form {
+            max-width: 600px;
+            margin: 3rem auto;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 3rem;
+            border-radius: 25px;
+            box-shadow: 0 15px 50px rgba(0,0,0,0.1);
+        }
+
+        .form-group {
+            margin-bottom: 2rem;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: #1a1a1a;
+            font-size: 1.1rem;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 15px 20px;
+            border: 2px solid transparent;
+            border-radius: 12px;
+            font-size: 1rem;
+            font-family: 'Poppins', sans-serif;
+            background: white;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.2);
+        }
+
+        .submit-btn {
+            width: 100%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 18px;
+            font-size: 1.3rem;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 700;
+            transition: all 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 35px rgba(102, 126, 234, 0.4);
+        }
+
+        /* Footer */
+        footer {
+            background: #1a1a1a;
+            color: white;
+            padding: 3rem 2rem 1rem;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        @media (max-width: 768px) {
+            .course-hero h1 { font-size: 3rem; }
+            .section-title { font-size: 2.5rem; }
+            .nav-links { display: none; }
+            .poster-container { padding: 2rem; }
+            .level-card { padding: 2rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">METU</a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="back-home">← Back to Home</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="course-hero">
+        <span class="hero-flag">🚩</span>
+        <p class="excellent-choice">🎉 उत्तम निवड (Excellent Choice)!</p>
+        <h1>Learn Marathi</h1>
+        <p class="course-subtitle">Connect with the culture of Maharashtra and 83+ million speakers worldwide</p>
+    </section>
+
+    <section class="language-facts">
+        <div class="container">
+            <h2 class="section-title">Why Learn Marathi?</h2>
+            <p class="section-subtitle">Gateway to the business capital and rich cultural heritage of India</p>
+
+            <div class="facts-grid">
+                <div class="fact-card">
+                    <div class="fact-icon">🏙️</div>
+                    <h3>Business Hub</h3>
+                    <p>Mumbai and Pune are powerhouses of finance and IT. Knowing Marathi builds instant trust in local business circles and administration.</p>
+                </div>
+
+                <div class="fact-card">
+                    <div class="fact-icon">🎭</div>
+                    <h3>Artistic Legacy</h3>
+                    <p>Explore legendary Marathi theatre, literature, and cinema that has shaped Indian storytelling for decades.</p>
+                </div>
+
+                <div class="fact-card">
+                    <div class="fact-icon">⚔️</div>
+                    <h3>History & Pride</h3>
+                    <p>Dive deep into the history of the Maratha Empire and the profound philosophy of saints like Tukaram and Dnyaneshwar.</p>
+                </div>
+            </div>
+
+            <div style="margin-top: 4rem; text-align: center;">
+                <h3 style="font-size: 2rem; margin-bottom: 2rem; color: #764ba2;">Where Marathi is Spoken</h3>
+                <div class="countries-list">
+                    <span class="country-tag">🇮🇳 Maharashtra</span>
+                    <span class="country-tag">🇮🇳 Goa (Co-official)</span>
+                    <span class="country-tag">🇮🇳 Karnataka (Minority)</span>
+                    <span class="country-tag">🇮🇳 Gujarat (Minority)</span>
+                    <span class="country-tag">🌎 USA (Diaspora)</span>
+                    <span class="country-tag">🌎 UK (Diaspora)</span>
+                    <span class="country-tag">🌎 UAE (Diaspora)</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="course-poster">
+        <div class="container">
+            <div class="poster-container">
+                <h2 class="section-title">Course Overview</h2>
+                <p class="section-subtitle">Master the Devanagari script and conversational Marathi fluency</p>
+
+                <div class="poster-content">
+                    <div class="poster-item">
+                        <h3>Live Sessions</h3>
+                        <p>3x Per Week</p>
+                    </div>
+                    <div class="poster-item">
+                        <h3>Class Size</h3>
+                        <p>Max 15 Students</p>
+                    </div>
+                    <div class="poster-item">
+                        <h3>Duration Range</h3>
+                        <p>15 Days - 3 Months</p>
+                    </div>
+                    <div class="poster-item">
+                        <h3>Expert Tutors</h3>
+                        <p>Native Speakers</p>
+                    </div>
+                    <div class="poster-item">
+                        <h3>Learning Mode</h3>
+                        <p>Interactive & Live</p>
+                    </div>
+                    <div class="poster-item">
+                        <h3>Certificate</h3>
+                        <p>Upon Completion</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="course-levels">
+        <div class="container">
+            <h2 class="section-title">Choose Your Level</h2>
+            <p class="section-subtitle">Structured paths for your journey in Marathi</p>
+
+            <div class="levels-grid">
+                <div class="level-card">
+                    <span class="level-badge">Beginner</span>
+                    <h3>Marathi Foundation</h3>
+                    <p class="duration">⏱️ Duration: 15-20 Days</p>
+                    <p class="level-description">Master the script and basic phonetics. Start with simple greetings and introductions.</p>
+                    <ul class="level-features">
+                        <li>Alphabet & Pronunciation</li>
+                        <li>Basic Greetings (Namaskar)</li>
+                        <li>Numbers, Food & Colors</li>
+                        <li>Essential Words (300+)</li>
+                        <li>Basic Sentence Framing</li>
+                    </ul>
+                    <div class="level-price">₹2,999</div>
+                </div>
+
+                <div class="level-card">
+                    <span class="level-badge">Elementary</span>
+                    <h3>Level 1 Marathi</h3>
+                    <p class="duration">⏱️ Duration: 1 Month</p>
+                    <p class="level-description">Build foundation grammar and handle daily interactions with locals with confidence.</p>
+                    <ul class="level-features">
+                        <li>Daily Routine Vocabulary</li>
+                        <li>Present & Past Tenses</li>
+                        <li>Market & Travel Interaction</li>
+                        <li>Hotel & Travel Scenarios</li>
+                        <li>Cultural Do's & Don'ts</li>
+                    </ul>
+                    <div class="level-price">₹5,999</div>
+                </div>
+
+                <div class="level-card">
+                    <span class="level-badge">Intermediate</span>
+                    <h3>Level 2 Marathi</h3>
+                    <p class="duration">⏱️ Duration: 2 Months</p>
+                    <p class="level-description">Deep dive into literature and formal usage. Express complex thoughts and social opinions.</p>
+                    <ul class="level-features">
+                        <li>Future & Imperfect Tenses</li>
+                        <li>Formal vs Informal Speech</li>
+                        <li>Expressing Opinions</li>
+                        <li>Listening to Audio/Podcasts</li>
+                        <li>Social Scenarios</li>
+                    </ul>
+                    <div class="level-price">₹9,999</div>
+                </div>
+
+                <div class="level-card">
+                    <span class="level-badge">Advanced</span>
+                    <h3>Professional Fluency</h3>
+                    <p class="duration">⏱️ Duration: 3 Months</p>
+                    <p class="level-description">Master the language for work, public speaking, and near-native academic analysis.</p>
+                    <ul class="level-features">
+                        <li>Business Negotiations</li>
+                        <li>Advanced Writing</li>
+                        <li>Idioms & Proverbs</li>
+                        <li>History & Art Discussion</li>
+                        <li>Near-Native Fluency</li>
+                    </ul>
+                    <div class="level-price">₹14,999</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="batch-schedule">
+        <div class="container">
+            <h2 class="section-title">नवीन तुकडी लवकरच! (Next Batch!)</h2>
+            <div class="batch-info">
+                <p class="batch-date">📅 15th of Every Month</p>
+                <p class="batch-text">New cohorts start monthly. Small groups ensure you get personalized attention for the perfect accent.</p>
+                <div class="spots-left">⚡ Limited to 15 students per batch</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="registration">
+        <div class="container">
+            <h2 class="section-title">Confirm Your Slot</h2>
+            <p class="section-subtitle">Secure your place in the upcoming Marathi cohort</p>
+
+            <form class="registration-form" id="registrationForm">
+                <div class="form-group">
+                    <label for="fullName">Full Name *</label>
+                    <input type="text" id="fullName" name="fullName" required placeholder="Enter your full name">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number (Include country code) *</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="+91 XXXXX XXXXX">
+                </div>
+
+                <div class="form-group">
+                    <label for="proficiency">Language of Proficiency (Mode of Class Delivery) *</label>
+                    <select id="proficiency" name="proficiency" required>
+                        <option value="hindi">Hindi</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="level">Select Your Level *</label>
+                    <select id="level" name="level" required>
+                        <option value="">Choose a level...</option>
+                        <option value="basic">Marathi Foundation (15-20 Days) - ₹2,999</option>
+                        <option value="level1">Level 1 Marathi (1 Month) - ₹5,999</option>
+                        <option value="level2">Level 2 Marathi (2 Months) - ₹9,999</option>
+                        <option value="professional">Professional Fluency (3 Months) - ₹14,999</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="goal">What's your primary goal? *</label>
+                    <textarea id="goal" name="goal" rows="4" required placeholder="E.g., Business in Mumbai, Connect with heritage, Travel, etc."></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Confirm My Slot 🚀</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 METU - Master Every Tongue Universally. All rights reserved.</p>
+            <p style="margin-top: 1rem;"><a href="index.html" style="color: #f093fb; text-decoration: none;">← Back to All Languages</a></p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('registrationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('🎉 अभिनंदन (Abhinandan)! Your slot has been confirmed!\n\nWe will send you the Marathi starter guide and payment details via email within 24 hours.\n\nWelcome to METU Marathi Cohort!');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

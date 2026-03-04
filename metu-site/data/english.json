@@ -1,0 +1,43 @@
+{
+  "language": "English",
+  "totalSpeakers": "1.5 Billion",
+  "worldPercentage": "18%",
+  "countries": [
+    { "code": "US", "percent": 95 },
+    { "code": "GB", "percent": 98 },
+    { "code": "IN", "percent": 12 },
+    { "code": "NG", "percent": 60 }
+  ],
+  "courses": [
+    {
+      "level": "Basic",
+      "duration": "10 days",
+      "price": "₹4,999",
+      "teacher": "John Doe"
+    },
+    {
+      "level": "Level 1",
+      "duration": "30 days",
+      "price": "₹9,999",
+      "teacher": "Jane Smith"
+    },
+    {
+      "level": "Level 2",
+      "duration": "60 days",
+      "price": "₹14,999",
+      "teacher": "Alex Brown"
+    },
+    {
+      "level": "Level 3",
+      "duration": "90 days",
+      "price": "₹19,999",
+      "teacher": "Emily Clark"
+    },
+    {
+      "level": "Pro",
+      "duration": "120 days",
+      "price": "₹29,999",
+      "teacher": "Michael Lee"
+    }
+  ]
+}

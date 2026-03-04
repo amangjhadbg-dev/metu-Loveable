@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>METU - Master Every Tongue Universally | Live Language Cohorts</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: #1a1a1a;
+            background: #f4f7f9;
+            overflow-x: hidden;
+        }
+
+        /* Animated Background */
+        .animated-bg {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            background-size: 400% 400%;
+            animation: gradientShift 15s ease infinite;
+        }
+
+        @keyframes gradientShift {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            font-size: 2rem;
+            font-weight: 800;
+            color: #764ba2;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 1.8rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: #1a1a1a;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.85rem;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover { color: #764ba2; }
+
+        /* Hero */
+        .hero {
+            padding: 160px 2rem 60px;
+            text-align: center;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: white;
+            padding: 6px 18px;
+            border-radius: 30px;
+            font-weight: 600;
+            color: #764ba2;
+            margin-bottom: 2rem;
+            font-size: 0.85rem;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .hero h1 {
+            font-size: 4.5rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            color: white;
+            text-shadow: 2px 2px 15px rgba(0,0,0,0.2);
+            line-height: 1.1;
+        }
+
+        .hero .gradient-text {
+            background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero p {
+            color: white;
+            font-size: 1.3rem;
+            max-width: 800px;
+            margin: 0 auto 3rem;
+            opacity: 0.95;
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 1.2rem;
+            justify-content: center;
+        }
+
+        .btn-white {
+            background: white;
+            color: #764ba2;
+            padding: 15px 35px;
+            border-radius: 50px;
+            font-weight: 700;
+            text-decoration: none;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .btn-outline {
+            border: 2px solid white;
+            color: white;
+            padding: 13px 35px;
+            border-radius: 50px;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        /* Stats Strip */
+        .stats-strip {
+            background: white;
+            padding: 60px 2rem;
+            text-align: center;
+        }
+
+        .stats-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .stat-box {
+            background: #f8faff;
+            padding: 40px 20px;
+            border-radius: 20px;
+            border: 1px solid #edf2f7;
+        }
+
+        .stat-box h2 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: #764ba2;
+            margin-bottom: 5px;
+        }
+
+        .stat-box p {
+            font-weight: 600;
+            color: #666;
+        }
+
+        /* Benefits Section */
+        .benefits {
+            padding: 100px 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            margin-top: 50px;
+        }
+
+        .benefit-card {
+            background: white;
+            padding: 3rem 2.5rem;
+            border-radius: 30px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.03);
+            text-align: left;
+            border-top: 5px solid #764ba2;
+            transition: transform 0.3s;
+        }
+
+        .benefit-card:hover { transform: translateY(-10px); }
+        .benefit-card span { font-size: 3rem; display: block; margin-bottom: 1.5rem; }
+        .benefit-card h3 { font-size: 1.6rem; font-weight: 800; margin-bottom: 1rem; color: #1a1a1a;}
+        .benefit-card p { font-size: 0.95rem; color: #555; }
+
+        /* Languages */
+        .languages { padding: 80px 2rem; background: #ffffff; }
+        .lang-container { max-width: 1400px; margin: 0 auto; }
+        .category-title { font-size: 2rem; font-weight: 800; margin: 3rem 0 1.5rem; color: #764ba2; }
+        .languages-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; }
+        .lang-card { background: #f8fafc; padding: 2rem; border-radius: 20px; text-align: center; text-decoration: none; color: #1a1a1a; border: 1px solid #edf2f7; transition: all 0.3s; }
+        .lang-card:hover { background: #764ba2; color: white; transform: scale(1.05); }
+        .lang-card span { font-size: 3rem; display: block; margin-bottom: 0.5rem; }
+
+        /* Success Ribbon */
+        .success-ribbon { background: #1a1a1a; color: white; padding: 15px 0; position: fixed; bottom: 0; width: 100%; overflow: hidden; white-space: nowrap; z-index: 2000; }
+        .ribbon-track { display: inline-block; animation: scroll 45s linear infinite; }
+        .story-item { display: inline-block; margin: 0 50px; font-weight: 600; font-size: 0.9rem; }
+        .story-item span { color: #f093fb; margin-right: 10px; }
+
+        @keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+        footer { padding: 100px 2rem 120px; text-align: center; background: #fff; }
+    </style>
+</head>
+<body>
+
+    <div class="animated-bg"></div>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">METU</a>
+            <ul class="nav-links">
+                <li><a href="#benefits">Why METU</a></li>
+                <li><a href="#languages">Languages</a></li>
+                <li><a href="faculty.html">Be a Faculty</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">🌍 World's #1 Live Cohort Language Platform</div>
+            <h1>Master <span class="gradient-text">Every Tongue</span> Universally</h1>
+            <p>Connect with 90% of humanity through live, cohort-based learning. Your passport to global opportunities starts here.</p>
+            <div class="hero-btns">
+                <a href="#languages" class="btn-white">Start Your Journey 🚀</a>
+                <a href="#languages" class="btn-outline">Explore Languages</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats-strip">
+        <div class="stats-container">
+            <div class="stat-box">
+                <h2>16</h2>
+                <p>Major Languages</p>
+            </div>
+            <div class="stat-box">
+                <h2>90%</h2>
+                <p>Humanity Coverage</p>
+            </div>
+            <div class="stat-box">
+                <h2>Live</h2>
+                <p>Cohort Learning</p>
+            </div>
+            <div class="stat-box">
+                <h2>100%</h2>
+                <p>Structured Method</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="benefits" class="benefits">
+        <h2 class="section-title">Why Learn With METU?</h2>
+        <p class="section-subtitle">Unlock doors to unlimited opportunities across the globe</p>
+        <div class="benefits-grid">
+            <div class="benefit-card"><span>✈️</span><h3>Moving Abroad</h3><p>Relocating? Skip culture shock. Speak confidently from day one and integrate seamlessly into your new home.</p></div>
+            <div class="benefit-card"><span>📊</span><h3>Career Promotion</h3><p>Stand out. Bilingual professionals are 40% more likely to get promoted and unlock senior roles faster.</p></div>
+            <div class="benefit-card"><span>💎</span><h3>Quick Salary Raise</h3><p>Language skills = higher pay. Companies reward multilingual staff with 10-15% salary premiums.</p></div>
+            <div class="benefit-card"><span>🎓</span><h3>Study Abroad</h3><p>Access world-class universities. Meet language requirements for top institutions globally with our expert help.</p></div>
+            <div class="benefit-card"><span>🧠</span><h3>Personal Growth</h3><p>Boost memory and gain confidence. Learning languages rewires your brain for success in all areas of life.</p></div>
+            <div class="benefit-card"><span>🌐</span><h3>Global Network</h3><p>Build authentic relationships. Connect with business partners and friends across continents and cultures.</p></div>
+        </div>
+    </section>
+
+    <section id="languages" class="languages">
+        <div class="lang-container">
+            <div class="category-title">Global Languages</div>
+            <div class="languages-grid">
+                <a href="english.html" class="lang-card"><span>🇬🇧</span><h4>English</h4><p>1.5B Speakers</p></a>
+                <a href="mandarin.html" class="lang-card"><span>🇨🇳</span><h4>Mandarin</h4><p>1.1B Speakers</p></a>
+                <a href="spanish.html" class="lang-card"><span>🇪🇸</span><h4>Spanish</h4><p>560M Speakers</p></a>
+                <a href="french.html" class="lang-card"><span>🇫🇷</span><h4>French</h4><p>280M Speakers</p></a>
+                <a href="arabic.html" class="lang-card"><span>🇸🇦</span><h4>Arabic</h4><p>275M Speakers</p></a>
+                <a href="russian.html" class="lang-card"><span>🇷🇺</span><h4>Russian</h4><p>255M Speakers</p></a>
+                <a href="portuguese.html" class="lang-card"><span>🇧🇷</span><h4>Portuguese</h4><p>264M Speakers</p></a>
+                <a href="german.html" class="lang-card"><span>🇩🇪</span><h4>German</h4><p>135M Speakers</p></a>
+                <a href="japanese.html" class="lang-card"><span>🇯🇵</span><h4>Japanese</h4><p>125M Speakers</p></a>
+                <a href="korean.html" class="lang-card"><span>🇰🇷</span><h4>Korean</h4><p>82M Speakers</p></a>
+                <a href="italian.html" class="lang-card"><span>🇮🇹</span><h4>Italian</h4><p>85M Speakers</p></a>
+            </div>
+
+            <div class="category-title">Regional Specialties</div>
+            <div class="languages-grid">
+                <a href="hindi.html" class="lang-card"><span>🇮🇳</span><h4>Hindi</h4><p>610M Speakers</p></a>
+                <a href="bangla.html" class="lang-card"><span>🐅</span><h4>Bangla</h4><p>273M Speakers</p></a>
+                <a href="marathi.html" class="lang-card"><span>🚩</span><h4>Marathi</h4><p>99M Speakers</p></a>
+                <a href="tamil.html" class="lang-card"><span>🛕</span><h4>Tamil</h4><p>87M Speakers</p></a>
+                <a href="kannada.html" class="lang-card"><span>🟡🔴</span><h4>Kannada</h4><p>56M Speakers</p></a>
+            </div>
+        </div>
+    </section>
+
+    <div class="success-ribbon">
+        <div class="ribbon-track">
+            <div class="story-item"><span>🚀 SUCCESS:</span> Aditi moved to Berlin after her German B1 batch at METU!</div>
+            <div class="story-item"><span>💰 100% HIKE:</span> Vikram doubled his package by joining a Spanish MNC!</div>
+            <div class="story-item"><span>🤝 CLIENTS:</span> Sameer increased Gulf client retention by 45% using Arabic!</div>
+            <div class="story-item"><span>🎓 DREAM:</span> Priya cleared JLPT N2 and got accepted into Tokyo University!</div>
+            <div class="story-item"><span>📈 REVENUE:</span> TechCorp scaled to 5 new countries after training staff at METU!</div>
+            <div class="story-item"><span>🚀 SUCCESS:</span> Aditi moved to Berlin after her German B1 batch at METU!</div>
+            <div class="story-item"><span>💰 100% HIKE:</span> Vikram doubled his package by joining a Spanish MNC!</div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="logo" style="margin-bottom: 10px;">METU</div>
+        <p>&copy; 2025 Master Every Tongue Universally. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

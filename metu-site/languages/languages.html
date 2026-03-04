@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Language | METU</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+      color: #1a1a1a;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: auto;
+      padding: 120px 2rem 80px;
+    }
+
+    h1 {
+      text-align: center;
+      color: white;
+      font-size: 4rem;
+      font-weight: 800;
+      margin-bottom: 1rem;
+    }
+
+    .stats {
+      display: flex;
+      justify-content: center;
+      gap: 3rem;
+      color: white;
+      margin-bottom: 4rem;
+      flex-wrap: wrap;
+    }
+
+    .stats div {
+      font-size: 1.2rem;
+      font-weight: 600;
+    }
+
+    /* MAP */
+    .map-box {
+      background: white;
+      border-radius: 30px;
+      padding: 3rem;
+      margin-bottom: 5rem;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+    }
+
+    .map-box h2 {
+      text-align: center;
+      font-size: 2.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .map-placeholder {
+      height: 420px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, #667eea15, #f093fb15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      color: #666;
+      font-weight: 600;
+    }
+
+    /* COURSES */
+    .courses-title {
+      text-align: center;
+      color: white;
+      font-size: 3rem;
+      margin-bottom: 3rem;
+      font-weight: 800;
+    }
+
+    .courses {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2.5rem;
+    }
+
+    .course-card {
+      background: white;
+      border-radius: 25px;
+      overflow: hidden;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+      transition: transform 0.3s;
+    }
+
+    .course-card:hover {
+      transform: translateY(-10px);
+    }
+
+    .course-body {
+      padding: 2rem;
+    }
+
+    .course-level {
+      font-size: 1.6rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    .course-meta {
+      color: #666;
+      margin-bottom: 1rem;
+    }
+
+    .course-price {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: #764ba2;
+    }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 2.5rem; }
+      .courses-title { font-size: 2.2rem; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <h1 id="languageName">Language</h1>
+
+    <div class="stats">
+      <div>Total Speakers: <span id="totalSpeakers"></span></div>
+      <div>World Coverage: <span id="worldPercentage"></span></div>
+      <div>Countries: <span id="countryCount"></span></div>
+    </div>
+
+    <div class="map-box">
+      <h2>Global Speaker Distribution</h2>
+      <div class="map-placeholder">
+        World Map (SVG will be added here)
+      </div>
+    </div>
+
+    <div class="courses-title">Courses Available</div>
+    <div class="courses" id="courses"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
